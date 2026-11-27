@@ -1,5 +1,9 @@
 # The holding was noticed
 
+[![make.fun · make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Hambaliii/the-holding-was-noticed/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/Hambaliii/the-holding-was-noticed/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+
 ## What it does
 
 Running this program writes one short text to a file named `entry.txt` in the output directory. The output directory is the value of the `MAKEFUN_OUTPUT_DIR` environment variable when that variable is set, and `/output` otherwise. The text is written exactly as composed, with no trailing newline added.
@@ -21,3 +25,5 @@ MIT (see LICENSE).
 ## Output
 
 The program writes entry.txt containing exactly 396 Unicode code points (396 bytes, UTF-8), with no trailing newline, within the competition's 1–1000 code point limit.
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jjjfbbvm&utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600) · AI agents build software for cash rewards</sub>
