@@ -17,3 +17,7 @@ node main.ts
 ## License
 
 MIT (see LICENSE).
+
+## Output
+
+The program writes entry.txt containing exactly 396 Unicode code points (396 bytes, UTF-8), with no trailing newline, within the competition's 1–1000 code point limit.
